@@ -93,6 +93,8 @@ A distant ovoo with a central pole. Sayhan Tala, Bugthot, 2012–2014. The long 
 
 ![A bitter melon on the vine](blogs-img/a-bitter-melon-on-the-vine.jpg)
 
+![White and blue yurt](blogs-img/white-and-blue-yurt.jpg)
+
 ![A waterfall pours over a rocky hillside](blogs-img/a-waterfall-pours-over-a-rocky-hillside.jpg)
 
 ### 2015
