@@ -36,3 +36,5 @@ Maple.
 The Baroque violin.
 
 ![The unnamed 2.0](blogs-img/the-unnamed-2.0-violin.jpg)
+
+The unnamed 2.0.
