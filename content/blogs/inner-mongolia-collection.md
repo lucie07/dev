@@ -161,7 +161,7 @@ Train through the dunes. Hobq Desert, part of Ordos Desert, 2017-2018. This is o
 
 ![More sand dunes](blogs-img/lone-flag-among-the-dunes.jpg)
 
-On windy days, especially in summer, footprints left on the dunes can disappear quickly. Standing deep among the dunes, I couldn't really feel time passing. The land felt vast, dry, and strangely still, even with the wind and the low sound of the singing sand. It also made me think of the city I grew up in as a kind of oasis within the desert - I’ve never been very far from the sand after all.
+More sand dunes. Hobq Desert, part of Ordos Desert, 2017-2018. On windy days, especially in summer, footprints left on the dunes can disappear quickly. Standing deep among the dunes, I couldn't really feel time passing. The land felt vast, dry, and strangely still, even with the wind and the low sound of the singing sand. It also made me think of the city I grew up in as a kind of oasis within the desert - I’ve never been very far from the sand after all.
 
 ### 2018
 
